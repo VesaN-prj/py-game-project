@@ -17,6 +17,7 @@ def main():
     
     while True:
         screen.fill("black")
+        player.update(dt)
         player.draw(screen)
 
         # update screen
